@@ -4,7 +4,7 @@
  */
 
 const LOCAL_URL = 'http://localhost:5001/api/v1';
-const CLOUD_RUN_URL = 'https://fintrack-backend-api-335711726164.asia-south1.run.app/api/v1';
+const CLOUD_RUN_URL = 'https://backend-0f5d.onrender.com/api/v1';
 
 const ENV_API_URL = import.meta.env?.VITE_API_URL;
 const FORCE_DEPLOYED = import.meta.env?.VITE_USE_DEPLOYED_BACKEND === 'true';
